@@ -28,3 +28,4 @@ pnpm-debug.log*
 # jetbrains setting folder
 .idea/
 public/film/
+.claude/settings.local.json
